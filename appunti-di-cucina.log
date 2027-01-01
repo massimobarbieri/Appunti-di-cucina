@@ -1,15 +1,15 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Debian) (preloaded format=pdflatex 2026.7.30)  1 AUG 2026 15:34
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Debian) (preloaded format=pdflatex 2026.12.11)  1 JAN 2027 15:07
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
 **appunti-di-cucina.tex
 (./appunti-di-cucina.tex
-LaTeX2e <2026-06-01>
-L3 programming layer <2026-06-18>
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-09-09>
 (/usr/share/texlive/texmf-dist/tex/latex/base/report.cls
-Document Class: report 2025/01/22 v1.4n Standard LaTeX document class
+Document Class: report 2026-06-04 v1.4n Standard LaTeX document class
 (/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo
-File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+File: size10.clo 2026-06-04 v1.4n Standard LaTeX file (size option)
 )
 \c@part=\count276
 \c@chapter=\count277
@@ -44,7 +44,7 @@ Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 \@temptokenb=\toks17
 )
 (/usr/share/texlive/texmf-dist/tex/latex/tools/multicol.sty
-Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
+Package: multicol 2026/06/26 v2.0b multicolumn formatting (FMi)
 \c@tracingmulticols=\count285
 \mult@box=\box53
 \multicol@leftmargin=\dimen151
@@ -115,23 +115,23 @@ Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
 \g__mc_curr_col_int=\count295
 )
 (/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
-Package: babel 2026/06/14 v26.9 The multilingual framework for LuaLaTeX, pdfLaT
-eX and XeLaTeX
+Package: babel 2026/11/10 v26.16 The multilingual framework for LuaLaTeX, pdfLa
+TeX and XeLaTeX
 \babel@savecnt=\count296
 LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input li
-ne 2084.
+ne 2100.
 LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input li
-ne 2086.
+ne 2102.
 LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input lin
-e 2088.
+e 2104.
 LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input lin
-e 2089.
+e 2105.
 LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) 
-on input line 2090.
+on input line 2106.
 LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) 
-on input line 2092.
+on input line 2108.
 LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) 
-on input line 2117.
+on input line 2133.
 \U@D=\dimen160
 \l@unhyphenated=\language10
 
@@ -141,7 +141,7 @@ on input line 2117.
 
 (/usr/share/texlive/texmf-dist/tex/generic/babel/locale/it/babel-italian.tex)
 Package babel Info: Importing font and identification data for 'italian'
-(babel)             from babel-it.ini. Reported on input line 4380.
+(babel)             from babel-it.ini. Reported on input line 4485.
 
 (/usr/share/texlive/texmf-dist/tex/generic/babel-italian/italian.ldf
 Language: italian 2026/01/13 v.1.5.02 Italian support for the babel system
@@ -241,7 +241,7 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \@thisrulewidth=\dimen181
 )
 (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
-Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+Package: graphicx 2026-06-26 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
 
 (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
 Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
@@ -261,7 +261,7 @@ Package graphics Info: Driver file: pdftex.def on input line 106.
 Package: cookingsymbols 2014/12/28 v1.1 symbols for recipes by Sven Harder
 )
 (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
-Package: hyperref 2026-06-17 v7.01r Hypertext links for LaTeX
+Package: hyperref 2026-11-03 v7.01t Hypertext links for LaTeX
 
 (/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
@@ -289,8 +289,8 @@ Package pdftexcmds Info: \pdfdraftmode found.
 (/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
 )
-(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
-Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
+(/usr/share/texlive/texmf-dist/tex/latex/nameref/nameref.sty
+Package: nameref 2026-11-03 v2.60 Cross-referencing by name of section
 
 (/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
@@ -312,7 +312,7 @@ Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
 \Hy@pagecounter=\count312
 
 (/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def
-File: pd1enc.def 2026-06-17 v7.01r Hyperref: PDFDocEncoding definition (HO)
+File: pd1enc.def 2026-11-03 v7.01t Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
 ... no UTF-8 mapping file for font encoding PD1
 )
@@ -322,7 +322,7 @@ Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 \Hy@SavedSpaceFactor=\count313
 
 (/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def
-File: puenc.def 2026-06-17 v7.01r Hyperref: PDF Unicode definition (HO)
+File: puenc.def 2026-11-03 v7.01t Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
 ... no UTF-8 mapping file for font encoding PU
 )
@@ -366,7 +366,7 @@ Package hyperref Info: PDF/A mode OFF on input line 6121.
 Package hyperref Info: Driver (autodetected): hpdftex.
 
 (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
-File: hpdftex.def 2026-06-17 v7.01r Hyperref driver for pdfTeX
+File: hpdftex.def 2026-11-03 v7.01t Hyperref driver for pdfTeX
 \Fld@listcount=\count319
 \c@bookmark@seq@number=\count320
 
@@ -386,8 +386,8 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 
 
 Writing index file appunti-di-cucina.idx
-(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
-File: l3backend-pdftex.def 2026-02-18 L3 backend support: PDF output (pdfTeX)
+(/usr/share/texlive/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
+File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count321
 )
 (./appunti-di-cucina.aux)
@@ -586,58 +586,59 @@ Capitolo 9.
 ]) (./Ricette/Dolci/bigne.tex
 [50]) (./Ricette/Dolci/biscotti-di-natale.tex [51])
 (./Ricette/Dolci/cassatine-siciliane.tex [52]
-<img/cassatina.png, id=661, 153.9351pt x 60.9477pt>
+<img/cassatina.png, id=666, 153.9351pt x 60.9477pt>
 File: img/cassatina.png Graphic file (type png)
 <use img/cassatina.png>
 Package pdftex.def Info: img/cassatina.png  used on input line 59.
 (pdftex.def)             Requested size: 162.6075pt x 64.3866pt.
 )
-(./Ricette/Dolci/cioccolata-in-tazza.tex [53 <./img/cassatina.png>])
-(./Ricette/Dolci/crema-pasticcera.tex [54])
-(./Ricette/Dolci/crostata-di-limone.tex [55])
-(./Ricette/Dolci/gelato-fiordilatte.tex [56])
-(./Ricette/Dolci/gelato-stracciatella-al-basilico.tex [57])
-(./Ricette/Dolci/nocciolata.tex [58]) (./Ricette/Dolci/pancake.tex [59])
-(./Ricette/Dolci/frolla.tex [60]) (./Ricette/Dolci/saker-cheesecake.tex
-[61]) (./Ricette/Dolci/tortellini.tex [62]) [63]
+(./Ricette/Dolci/cheesecake-amaretti-e-caffe.tex [53 <./img/cassatina.png>])
+(./Ricette/Dolci/cioccolata-in-tazza.tex [54])
+(./Ricette/Dolci/crema-pasticcera.tex [55])
+(./Ricette/Dolci/crostata-di-limone.tex [56])
+(./Ricette/Dolci/gelato-fiordilatte.tex [57])
+(./Ricette/Dolci/gelato-stracciatella-al-basilico.tex [58])
+(./Ricette/Dolci/nocciolata.tex [59]) (./Ricette/Dolci/pancake.tex [60])
+(./Ricette/Dolci/frolla.tex [61]) (./Ricette/Dolci/saker-cheesecake.tex
+[62]) (./Ricette/Dolci/tortellini.tex [63]) [64]
 Capitolo 10.
-(./Ricette/Cocktails/kombucha.tex [64
+(./Ricette/Cocktails/kombucha.tex [65
 
-]) (./Ricette/Cocktails/mule.tex [65])
-(./Ricette/Cocktails/negroni.tex [66]
-<img/negroni.png, id=728, 375.0813pt x 232.34805pt>
+]) (./Ricette/Cocktails/mule.tex [66])
+(./Ricette/Cocktails/negroni.tex [67]
+<img/negroni.png, id=737, 375.0813pt x 232.34805pt>
 File: img/negroni.png Graphic file (type png)
 <use img/negroni.png>
 Package pdftex.def Info: img/negroni.png  used on input line 39.
 (pdftex.def)             Requested size: 375.08038pt x 232.34747pt.
-) [67 <./img/negroni.png>]
+) [68 <./img/negroni.png>]
 Capitolo 11.
-(./Ricette/Cocktails/bitter.tex [68
+(./Ricette/Cocktails/bitter.tex [69
 
-]) (./Ricette/Cocktails/gin.tex [69])
-(./Ricette/Cocktails/vermouth.tex [70]) (./Ricette/Basi/giardiniera.tex
-[71]) [72] [73
+]) (./Ricette/Cocktails/gin.tex [70])
+(./Ricette/Cocktails/vermouth.tex [71]) (./Ricette/Basi/giardiniera.tex
+[72]) [73] [74
 
 ]
 runsystem(makeindex appunti-di-cucina.idx)...executed safely (allowed).
 
- (./appunti-di-cucina.ind [74
+ (./appunti-di-cucina.ind [75
 
 
-]) [75] (./appunti-di-cucina.aux)
+]) [76] (./appunti-di-cucina.aux)
  ***********
-LaTeX2e <2026-06-01>
-L3 programming layer <2026-06-18>
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-09-09>
  ***********
 Package rerunfilecheck Info: File `appunti-di-cucina.out' has not changed.
-(rerunfilecheck)             Checksum: 5C1E8132FED0F5C6B2CCD2904ED706CF;11356.
+(rerunfilecheck)             Checksum: 4895DE91EEE5E59C6D19D96FA0E2FC3A;11556.
  ) 
 Here is how much of TeX's memory you used:
- 12340 strings out of 469033
- 206394 string characters out of 5457504
- 643860 words of memory out of 5000000
- 40862 multiletter control sequences out of 15000+600000
- 633636 words of font info for 60 fonts, out of 8000000 for 9000
+ 12546 strings out of 468833
+ 213402 string characters out of 5451523
+ 649657 words of memory out of 5000000
+ 41263 multiletter control sequences out of 15000+600000
+ 634404 words of font info for 60 fonts, out of 8000000 for 9000
  81 hyphenation exceptions out of 8191
  74i,11n,79p,794b,669s stack positions out of 10000i,1000n,20000p,200000b,200000s
  </home/mbarbieri/.texlive2026/texmf-var/fonts/pk/ljfour/public/cookingsymbol
@@ -653,10 +654,10 @@ ts/type1/public/amsfonts/cm/cmsl10.pfb></usr/share/texlive/texmf-dist/fonts/typ
 e1/public/amsfonts/cm/cmsy7.pfb></usr/share/texlive/texmf-dist/fonts/type1/publ
 ic/amsfonts/cm/cmti10.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm100
 0.pfb>
-Output written on appunti-di-cucina.pdf (79 pages, 385133 bytes).
+Output written on appunti-di-cucina.pdf (80 pages, 386833 bytes).
 PDF statistics:
- 1104 PDF objects out of 1200 (max. 8388607)
- 980 compressed objects within 10 object streams
- 173 named destinations out of 1000 (max. 500000)
- 611 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1115 PDF objects out of 1200 (max. 8388607)
+ 990 compressed objects within 10 object streams
+ 175 named destinations out of 1000 (max. 500000)
+ 619 words of extra memory for PDF output out of 10000 (max. 10000000)
 
