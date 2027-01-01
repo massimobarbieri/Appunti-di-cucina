@@ -20,7 +20,7 @@
 \contentsline {section}{\numberline {3.4}Rub delicato}{17}{section.3.4}%
 \contentsline {section}{\numberline {3.5}Rub: Magic Dust}{18}{section.3.5}%
 \contentsline {section}{\numberline {3.6}Patate al forno}{19}{section.3.6}%
-\contentsline {section}{\numberline {3.7}Salsa BBQ all'abicocca}{20}{section.3.7}%
+\contentsline {section}{\numberline {3.7}Salsa BBQ all'albicocca}{20}{section.3.7}%
 \contentsline {section}{\numberline {3.8}Sfoglia}{21}{section.3.8}%
 \contentsline {section}{\numberline {3.9}Shawarma}{22}{section.3.9}%
 \contentsline {chapter}{\numberline {4}Primi}{23}{chapter.4}%
@@ -51,10 +51,10 @@
 \contentsline {section}{\numberline {8.3}Vitello tonnato (CBT)}{48}{section.8.3}%
 \contentsline {chapter}{\numberline {9}Dolci}{49}{chapter.9}%
 \contentsline {section}{\numberline {9.1}Barrette energetiche}{50}{section.9.1}%
-\contentsline {section}{\numberline {9.2}Bigné (Pasta choux)}{51}{section.9.2}%
+\contentsline {section}{\numberline {9.2}Bignè (Pasta choux)}{51}{section.9.2}%
 \contentsline {section}{\numberline {9.3}Biscotti di Natale}{52}{section.9.3}%
 \contentsline {section}{\numberline {9.4}Cassatine siciliane}{53}{section.9.4}%
-\contentsline {section}{\numberline {9.5}Cheesecake amaretti e caffe}{54}{section.9.5}%
+\contentsline {section}{\numberline {9.5}Cheesecake amaretti e caffè}{54}{section.9.5}%
 \contentsline {section}{\numberline {9.6}Cioccolata in tazza}{55}{section.9.6}%
 \contentsline {section}{\numberline {9.7}Crema pasticcera}{56}{section.9.7}%
 \contentsline {section}{\numberline {9.8}Crostata di limone e mandorle}{57}{section.9.8}%
